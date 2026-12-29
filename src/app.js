@@ -154,7 +154,7 @@
   };
   // Native yes/no dialog (the app's web view has no window.confirm).
   window.ALR_confirm = function (msg) {
-    if (T && T.dialog && T.dialog.ask) return T.dialog.ask(msg, { title: 'ALR Grading', kind: 'warning', okLabel: 'Delete', cancelLabel: 'Cancel' });
+    if (T && T.dialog && T.dialog.ask) return T.dialog.ask(msg, { title: 'G.R.A.C.E.', kind: 'warning', okLabel: 'Delete', cancelLabel: 'Cancel' });
     return Promise.resolve(window.confirm(msg));
   };
 

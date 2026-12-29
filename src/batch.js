@@ -1,4 +1,4 @@
-// ALR Grading: Pre-grade batch mode (desktop app only).
+// G.R.A.C.E.: Pre-grade batch mode (desktop app only).
 // Drop a stack of photos (front, back, front, back…). Each card in turn gets the photo check,
 // straightening, centering, card recognition and the whitening finder on its own; you confirm the
 // card, fix anything flagged, and save. The right-hand column ranks the cards by what grading
@@ -176,7 +176,7 @@
       });
       font('Inter', 'bold', 11); doc.text(list.length + (list.length === 1 ? ' card' : ' cards') + ' · combined expected gain +' + api.money(total) + ' after fees', L, y + 14);
       font('Inter', 'normal', 7.5, MUTED);
-      doc.text(doc.splitTextToSize('Pre-grade estimates by the ALR Grading app. Gains use the graded prices and fees you typed and the odds for each grade; real results can differ. Not affiliated with PSA, TAG, Beckett or CGC.', R - L), L, 760);
+      doc.text(doc.splitTextToSize('Pre-grade estimates by the G.R.A.C.E. app. Gains use the graded prices and fees you typed and the odds for each grade; real results can differ. Not affiliated with PSA, TAG, Beckett or CGC.', R - L), L, 760);
       return G().saveFile(doc.output('blob'), 'ALR_submission_list_' + B.co.toUpperCase() + '_' + new Date().toISOString().slice(0, 10) + '.pdf');
     }).then(function (msg) { B.flash = 'Saved ' + (msg || 'the list'); render(); })
       .catch(function () { B.flash = 'Couldn’t make the list.'; render(); });

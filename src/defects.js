@@ -1,4 +1,4 @@
-// ALR Grading: Pre-grade close-ups + whitening finder (desktop app only).
+// G.R.A.C.E.: Pre-grade close-ups + whitening finder (desktop app only).
 // Looks along a card's corners and edges for white spots: wear showing through the ink. It only
 // suggests; the Inspection ratings stay the user's call. It can't see surface scratches, print
 // lines or dents. Everything runs on this computer.

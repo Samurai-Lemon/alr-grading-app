@@ -1,4 +1,4 @@
-// ALR Grading — Pre-grade (desktop app only; not part of the website).
+// G.R.A.C.E. — Pre-grade (desktop app only; not part of the website).
 // Measure centering on front/back photos, rate corners, edges and surface, and get sub-grades and
 // an estimated grade for PSA, TAG, Beckett and CGC before sending a card off. Saved pre-grades get
 // their own PRE-000001 numbers and show read-only on alrinitiative.com.

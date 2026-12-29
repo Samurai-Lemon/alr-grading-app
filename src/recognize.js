@@ -1,4 +1,4 @@
-// ALR Grading — recognise a card from a photo (desktop app only).
+// G.R.A.C.E. — recognise a card from a photo (desktop app only).
 // 1. Crop the card using the centering guides' card-edge lines.
 // 2. Read printed text with Tesseract (bundled, runs offline): the name band at the top, the
 //    middle band (Yu-Gi-Oh! set code) and the bottom band (One Piece and Pokémon numbers).

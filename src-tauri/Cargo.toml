@@ -1,7 +1,7 @@
 [package]
 name = "alr-grading"
 version = "0.8.0"
-description = "ALR Grading desktop app"
+description = "G.R.A.C.E. desktop app"
 edition = "2021"
 
 [build-dependencies]

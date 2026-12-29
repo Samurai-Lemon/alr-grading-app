@@ -1,4 +1,4 @@
-// ALR Grading desktop app.
+// G.R.A.C.E. desktop app.
 // Hide the extra console window on Windows release builds.
 #![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]
 
@@ -75,7 +75,7 @@ fn main() {
         .plugin(tauri_plugin_opener::init())
         .invoke_handler(tauri::generate_handler![default_dir, save_label, save_file])
         .run(tauri::generate_context!())
-        .expect("error while running ALR Grading");
+        .expect("error while running G.R.A.C.E.");
 }
 
 #[cfg(test)]

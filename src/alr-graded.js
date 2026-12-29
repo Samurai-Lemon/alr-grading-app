@@ -277,13 +277,13 @@
       }
       if (isPre) {
         font('Inter', 'normal', 6.5, [154, 148, 136]);
-        txt('Pre-grade estimate by the ALR Grading app. Not affiliated with PSA, TAG, Beckett or CGC; their grades can differ.', L, 769);
+        txt('Pre-grade estimate by the G.R.A.C.E. app. Not affiliated with PSA, TAG, Beckett or CGC; their grades can differ.', L, 769);
       }
       if (photo && d.photoIsOfficial) {
         font('Inter', 'normal', 6.5, [154, 148, 136]);
         txt('Card image: ' + (d.photoSource ? d.photoSource + ' (official card database)' : 'official card database') + '. Card art © its publisher.', L, 778);
       }
-      // Close-ups from the ALR Grading app's whitening finder (app reports only): one page per side.
+      // Close-ups from the G.R.A.C.E. app's whitening finder (app reports only): one page per side.
       (d.closeups || []).forEach(function (cu) {
         doc.addPage();
         if (icon) doc.addImage(icon, 'PNG', L, 36, 30, 30, 'icon', 'FAST');
@@ -772,7 +772,7 @@
         '<tr><td>Back centering</td><td>' + esc((cb.lr || '—') + ' · ' + (cb.tb || '—')) + '</td></tr>' +
         '<tr><td>Sub-grades</td><td>Centering ' + esc(fmtG(sub.centering)) + ' · Corners ' + esc(fmtG(sub.corners)) + ' · Edges ' + esc(fmtG(sub.edges)) + ' · Surface ' + esc(fmtG(sub.surface)) + '</td></tr>' +
         (pg.weak ? '<tr><td>Weakest areas</td><td>' + esc(pg.weak) + '</td></tr>' : '') + '</table>' +
-        '<div class="alr-cert-app">Pre-grades are made with the ALR Grading desktop app. They’re estimates, not a final grade, and ALR isn’t affiliated with PSA, TAG, Beckett or CGC. <a href="/label-creator#alr-lc-desk" class="internal">Get the app →</a></div>';
+        '<div class="alr-cert-app">Pre-grades are made with the G.R.A.C.E. desktop app. They’re estimates, not a final grade, and ALR isn’t affiliated with PSA, TAG, Beckett or CGC. <a href="/label-creator#alr-lc-desk" class="internal">Get the app →</a></div>';
     }
     box.innerHTML =
       '<div class="alr-cert-card">' +

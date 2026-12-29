@@ -1,4 +1,4 @@
-// ALR Grading: Pre-grade photo check + straighten (desktop app only).
+// G.R.A.C.E.: Pre-grade photo check + straighten (desktop app only).
 // Finds the card in a photo, flattens it into a straight card (63×88 mm, or Yu-Gi-Oh!'s 59×86 mm)
 // with a thin strip of table around it, then checks the photo: whole card in frame, big enough,
 // sharp, no glare, out of its sleeve. Everything runs on this computer; nothing is uploaded.

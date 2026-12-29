@@ -1,4 +1,4 @@
-# Builds ALR Grading for Mac (Apple Silicon + Intel) and Windows and publishes a GitHub
+# Builds G.R.A.C.E. for Mac (Apple Silicon + Intel) and Windows and publishes a GitHub
 # Release. Runs when a version tag like v0.1.0 is pushed, or by hand from the Actions tab.
 name: Release
 
@@ -49,15 +49,18 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
           tagName: ${{ github.ref_type == 'tag' && github.ref_name || format('v{0}', github.run_number) }}
-          releaseName: 'ALR Grading ${{ github.ref_type == ''tag'' && github.ref_name || github.run_number }}'
+          releaseName: 'G.R.A.C.E. ${{ github.ref_type == ''tag'' && github.ref_name || github.run_number }}'
           releaseBody: |
             Download the file for your computer:
-            - Mac (Apple Silicon, M1 and later): ALR.Grading_*_aarch64.dmg
-            - Mac (Intel): ALR.Grading_*_x64.dmg
-            - Windows: ALR.Grading_*_x64-setup.exe
+            - Mac (Apple Silicon, M1 and later): GRACE_*_aarch64.dmg
+            - Mac (Intel): GRACE_*_x64.dmg
+            - Windows: GRACE_*_x64-setup.exe
+
+            Already have ALR Grading? This is the same app with a new name: your sign-in and settings carry over. On
+            Windows the old one is removed for you; on a Mac, put ALR Grading in the Trash after installing this.
 
             This build is not code-signed with an Apple Developer ID yet, so the first launch needs one approval:
-            - Mac: drag ALR Grading into Applications and open it. When macOS says it can't verify the developer,
+            - Mac: drag GRACE into Applications and open it. When macOS says it can't verify the developer,
               click Done, then go to System Settings > Privacy & Security, scroll down and click "Open Anyway".
             - Windows: More info > Run anyway.
           releaseDraft: false
@@ -73,9 +76,12 @@ jobs:
           TAG: ${{ github.ref_type == 'tag' && github.ref_name || format('v{0}', github.run_number) }}
         run: |
           case "${{ matrix.rust_targets }}" in
-            aarch64-apple-darwin) SRC=$(ls src-tauri/target/aarch64-apple-darwin/release/bundle/dmg/*.dmg); NAME=ALR-Grading-mac-apple-silicon.dmg ;;
-            x86_64-apple-darwin)  SRC=$(ls src-tauri/target/x86_64-apple-darwin/release/bundle/dmg/*.dmg);  NAME=ALR-Grading-mac-intel.dmg ;;
-            *)                    SRC=$(ls src-tauri/target/release/bundle/nsis/*-setup.exe);              NAME=ALR-Grading-windows-setup.exe ;;
+            aarch64-apple-darwin) SRC=$(ls src-tauri/target/aarch64-apple-darwin/release/bundle/dmg/*.dmg); NAME=mac-apple-silicon.dmg ;;
+            x86_64-apple-darwin)  SRC=$(ls src-tauri/target/x86_64-apple-darwin/release/bundle/dmg/*.dmg);  NAME=mac-intel.dmg ;;
+            *)                    SRC=$(ls src-tauri/target/release/bundle/nsis/*-setup.exe);              NAME=windows-setup.exe ;;
           esac
-          cp "$SRC" "$NAME"
-          gh release upload "$TAG" "$NAME" --clobber
+          # (also under the app's old name: links to those, like the website's, still work)
+          for APP in GRACE ALR-Grading; do
+            cp "$SRC" "$APP-$NAME"
+            gh release upload "$TAG" "$APP-$NAME" --clobber
+          done

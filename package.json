@@ -2,7 +2,7 @@
   "name": "alr-grading-app",
   "private": true,
   "version": "0.8.0",
-  "description": "ALR Grading: the Grading Terminal from alrinitiative.com as a desktop app",
+  "description": "G.R.A.C.E.: the Grading Terminal from alrinitiative.com as a desktop app",
   "scripts": {
     "sync": "node scripts/sync.mjs",
     "dev": "tauri dev",

@@ -1,4 +1,4 @@
-// ALR Grading: Pre-grades vs real grades (desktop app only, in My Cards).
+// G.R.A.C.E.: Pre-grades vs real grades (desktop app only, in My Cards).
 // When a card comes back from PSA, TAG, Beckett or CGC, enter the real grade. It's saved in the
 // pre-grade's record (pregrade.real), shown on its public report page, and the list here works out
 // how close the pre-grades have been.

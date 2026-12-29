@@ -1,4 +1,4 @@
-// ALR Grading: Home (the desk and the binder), Settings, the light/dark theme and the header search.
+// G.R.A.C.E.: Home (the desk and the binder), Settings, the light/dark theme and the header search.
 // Home reads the same cards as My Cards (graded_cards, kind 'pregrade' and 'grade').
 (function () {
   function $(id) { return document.getElementById(id); }
@@ -106,7 +106,7 @@
     $('bd-off').hidden = !offline;
     $('bd-date').textContent = new Date().toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' });
     $('bd-h').innerHTML = s ? hello + '<br><i>One card on the desk.</i>'
-      : first ? 'Welcome to ALR Grading.<br><i>Your binder is empty.</i>'
+      : first ? 'Welcome to G.R.A.C.E.<br><i>Your binder is empty.</i>'
       : none ? (rows ? hello + '<br><i>Nothing in the binder yet.</i>' : hello)
       : hello + '<br><i>The desk is clear.</i>';
     $('bd-intro').hidden = !first;
